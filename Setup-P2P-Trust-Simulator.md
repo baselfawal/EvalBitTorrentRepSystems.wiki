@@ -17,6 +17,8 @@ to use.
 Introducing changes to the code will require compiling `javac TraceSimulator.java` You can run from the TraceGenerator
 from the IDE in this case the trace generator will pick the default values for the parameters.
 
+![Running Simulator from IDE](https://github.com/baselfawal/EvalBitTorrentRepSystems/blob/main/images/RunningP2PSimulatorIDE.png)
+
 **Note:** The C version is faster than the Java and I have use it specifically to run TNA-SL Algorithm as it was
 computational intensive
 
