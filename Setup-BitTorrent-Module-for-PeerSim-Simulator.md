@@ -1,0 +1,1 @@
+PeerSim is written in Java and can run on any java platform, I have run it on both Windows and Linux:
