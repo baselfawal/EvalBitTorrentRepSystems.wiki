@@ -1,4 +1,3 @@
-# Instructions for code compilation 
 
 [Setup BitTorrent module for ns-3 network simulator](https://github.com/baselfawal/EvalBitTorrentRepSystems/wiki/Setup-BitTorrent-module-for-ns-3-network-simulator)
 
