@@ -24,3 +24,12 @@ Optional to test if ns-3 is fine:
 
 `./waf -d debug --enable-examples --enable-tests –configure`
 
+## Compiling BitTorrent Simulator Library (VODSim):
+VODSim is an additional library to the existing ns-3.18+ installation developed by (Weingartner, et al., 2012) below is the steps to extract and compile the BitTorrent simulator VODSim:
+1. After compiling your ns3 compilation as per 11.1 download the VODSIM files from https://code.comsys.rwth-aachen.de/redmine/projects/vodsim
+1. Move VODSim into your ns-3 folder and extract it. 
+
+`tar –xvf VODSim-0.3.4.tar.bz2`
+1. To enable MPI support, add  `--enable-mpi. using . /waf build`.
+1. Test run , below extract showing the 
+
