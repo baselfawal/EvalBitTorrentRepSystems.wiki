@@ -8,9 +8,9 @@
 If you just run the code it will produce a trace file based on default values, I have used MS Excel to generate commands
 with different parameters to experiment different scenarios. The below command will generate a trace file for 100 users,
 5000 files, with no malicious peers and no pre trusted peers.
-
+![Composing Command line Parameters Using Excel Sheet](https://github.com/baselfawal/EvalBitTorrentRepSystems/blob/main/images/ComposingCMDLineParametersUsingExcelSheet.png)
 `java TraceGenerator -users 100 -files 5000 -trans 10000 -zipf 0.4 -output trace_0.trace -usr:pre_trusted 0 -usr:purely 0 -usr:feedback 0 -usr:provider 0 -usr:disguise 0 -usr:sybil 0 -band:max_conn 2 -band:period 1 -mode:smartgen TRUE -mode:warmup 0`
-
+![P2P Trust Simulator - Trace Generator](https://github.com/baselfawal/EvalBitTorrentRepSystems/blob/main/images/P2PTrustSimulator_TraceGenerator.png)
 After generating the trace file you will need to run the simulator against the trace file and pick one of the trust algorithms
 to use.
 
