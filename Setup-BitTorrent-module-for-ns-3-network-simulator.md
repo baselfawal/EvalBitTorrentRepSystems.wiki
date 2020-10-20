@@ -14,9 +14,13 @@ The steps are taken with help from YouTube video series (Choudhary, 2014):
 
 `./build.py --enable-examples --enable-tests`
 1. To test ns3, copy an example file `first.cc` from “examples” folder to the “scratch” folder and run it using waf.
+`./waf --run scratch/first`
+ 
+Optional to test if ns-3 is fine:
+`./test.py`
+`./test.py – core (to test core libraries)`
 
 1. Optional Debug examples Debug mode will allow you to see the output
 
 `./waf -d debug --enable-examples --enable-tests –configure`
-
 
