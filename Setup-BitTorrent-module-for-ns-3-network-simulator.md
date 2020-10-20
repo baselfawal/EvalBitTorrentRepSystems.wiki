@@ -3,13 +3,20 @@ Below are the steps to prepare for and compile Net-Sim version 3.18.2 (since it 
 The steps are taken with help from YouTube video series (Choudhary, 2014):
 1. After setting up your Linux server (Ubuntu), you need to update your OS
  `sudo apt-get update`
-1. ns-3 requires many prerequisite libraries the following command installs all the prerequisite libraries credit to (Choudhary, 2014). 
+1. ns-3 requires many prerequisite libraries the following command installs all the prerequisite libraries credit to (Choudhary, 2014).
+
 `sudo apt-get install gcc g++ python python-dev mercurial bzr gdb valgrind gsl-bin libgsl0-dev libgsl0ldbl flex bison tcpdump sqlite sqlite3 libsqlite3-dev libxml2 libxml2-dev libgtk2.0-0 libgtk2.0-dev uncrustify doxygen graphviz imagemagick texlive texlive-latex-extra texlive-generic-extra texlive-generic-recommended texinfo dia texlive texlive-latex-extra texlive-extra-utils texlive-generic-recommended texi2html python-pygraphviz python-kiwi python-pygoocanvas libgoocanvas-dev python-pygccxml`
 
 1. Extract the source code of ns3 to a folder location in your computer (source code can be downloaded from https://www.nsnam.org/
+
 `tar –xvf ns-allinone-3.20.tar.bz2`
-1. Compile everything: 
+1. Compile everything:
+
 `./build.py --enable-examples --enable-tests`
 1. To test ns3, copy an example file `first.cc` from “examples” folder to the “scratch” folder and run it using waf.
+
+1. Optional Debug examples Debug mode will allow you to see the output
+
+`./waf -d debug --enable-examples --enable-tests –configure`
 
 
