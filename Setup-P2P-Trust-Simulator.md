@@ -26,3 +26,4 @@ computational intensive
 TraceSimulator Class
 1. Add new identifier to TSYS enumerator
 1. Initialize the network with the new trust class
+1. Modify argument parser to parse command line for the new algorithm and create a new class for the new algorithm extended from the TMAlg interface.
