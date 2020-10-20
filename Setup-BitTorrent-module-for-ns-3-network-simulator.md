@@ -33,3 +33,24 @@ VODSim is an additional library to the existing ns-3.18+ installation developed 
 1. To enable MPI support, add  `--enable-mpi. using . /waf build`.
 1. Test run , below extract showing the 
 
+## Installing NetAnim
+NetAnim is used for network visualization,
+Before compiling NetAnim you need to install the Pre-requisite software packages 
+First install Synaptic tool to help download packages: `sudo apt-get install synaptic`
+Then install the below software packages.
+`Qt4-qmake`
+`Libqt4-dev`
+`Libxml2-dev`
+
+Compilation: 
+`make clean`
+`qmake NetAnim.Pro`
+`make`
+
+Run: `/NetAnim`  you might need to change directory to netanim-3.103 before you run.
+
+To use NetAnim library in your code add the following line:
+	`#include "ns3/netanim-module.h"`
+Before the simulator run add the following line, which indicates the output file name e.g. anim2.xml
+`AnimaitonInterface anim (“anim2.xml”)`
+ 
