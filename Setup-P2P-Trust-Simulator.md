@@ -1,3 +1,9 @@
+## Setup P2P Trust Simulator
+1. Browse to https://rtg.cis.upenn.edu/qtm/p2psim.php3
+1. Download code package from https://rtg.cis.upenn.edu/qtm/doc/p2p_sim_2009_10_25.zip
+1. Extract the zip file, there are two versions one for java and one for C
+
+
 ## Generate Trace files and Simulator commands
 If you just run the code it will produce a trace file based on default values, I have used MS Excel to generate commands
 with different parameters to experiment different scenarios. The below command will generate a trace file for 100 users,
