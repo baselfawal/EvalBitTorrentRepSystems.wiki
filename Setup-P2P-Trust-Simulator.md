@@ -18,7 +18,7 @@ to use.
 * Eigen: `java TraceSimulator -input trace_0.trace -tm eigen -strategy naive`
 * Tna-SL: `java TraceSimulator -input trace_0.trace -tm tnasl -strategy naive`
 * PeerTrust: `java TraceSimulator -input trace_0.trace -tm peertrust -strategy naive`
-
+![Running P2P Trust Simulator](https://github.com/baselfawal/EvalBitTorrentRepSystems/blob/main/images/RunningP2PTrustSimulator.png)
 ### Compile and Run
 Introducing changes to the code will require compiling `javac TraceSimulator.java` You can run from the TraceGenerator
 from the IDE in this case the trace generator will pick the default values for the parameters.
