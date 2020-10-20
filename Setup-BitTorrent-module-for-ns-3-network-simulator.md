@@ -32,6 +32,7 @@ VODSim is an additional library to the existing ns-3.18+ installation developed 
 `tar –xvf VODSim-0.3.4.tar.bz2`
 1. To enable MPI support, add  `--enable-mpi. using . /waf build`.
 1. Test run , below extract showing the 
+![VODSIM Run](https://github.com/baselfawal/EvalBitTorrentRepSystems/blob/main/images/VODSIM_Run.png)
 
 ## Installing NetAnim
 NetAnim is used for network visualization,
