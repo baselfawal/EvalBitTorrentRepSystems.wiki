@@ -25,7 +25,7 @@ Right click on Project and choose run as Java application and select Simulator- 
 You will need also to specify the configuration file argument
 Click Run --> Run Configuration …--> Arguments and enter the name of the configuration file used e.g. `.\config-BitTorrent.cfg`
 ![Providing Runtime Argument for PeerSim](https://github.com/baselfawal/EvalBitTorrentRepSystems/blob/main/images/ProvidingRuntimeArgumentPeersim.png)
-You can also go for a clean build by using Project  Clean … to rebuild the project.
+You can also go for a clean build by using Project --> Clean … to rebuild the project.
 5.2.1	Adding a selfish peer
 Modify class BitTorrent.java to add the selfish status property
 Add selfish property and set and get methods
@@ -37,10 +37,16 @@ And modify
 I have realized that there is a bug, the last piece of the last leecher takes too much time to complete
 First modified the configuration file to add additional for the experiment to add a selfish peers, newer distr is leecher distribution, seeder distr is seeder distribution
 `init.net peersim.bittorrent.NetworkInitializer`
+
 `init.net.protocol bittorrent`
+
 `init.net.transport urt`
+
 `init.net.newer_distr 60`
+
 `init.net.seeder_distr 15`
+
 `init.net.selfish_distr 25`
+
 In the NodeInitializer.java class I have added a code to initialize with selfish peers
 The selfish peer will decline any REQUEST message for a uploading a piece to other peer.
