@@ -19,4 +19,9 @@ Example for running PeerSim simulator from command line:
 `java -cp "peersim-1.0.5.jar;jep-2.3.0.jar;djep-1.0.0.jar" peersim.Simulator example/config-example1.txt`
 Running Simulator from within Eclipse IDE:
 Right click on Project and choose run as Java application and select Simulator- peersim as shown in the screen shot below
+
 ![Running Simulator from the IDE](https://github.com/baselfawal/EvalBitTorrentRepSystems/blob/main/images/RunningSimulatorIDE.png)
+
+You will need also to specify the configuration file argument
+Click Run --> Run Configuration …--> Arguments and enter the name of the configuration file used e.g. `.\config-BitTorrent.cfg`
+
