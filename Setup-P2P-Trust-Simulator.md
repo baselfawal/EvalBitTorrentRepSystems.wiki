@@ -38,4 +38,3 @@ TraceSimulator Class
 ![Initialize the network with the new trust class](https://github.com/baselfawal/EvalBitTorrentRepSystems/blob/main/images/CodeSnippetIntializeNewTrustClass.png)
 1. Modify argument parser to parse command line for the new algorithm and create a new class for the new algorithm extended from the TMAlg interface.
 ![new algorithm extended from the TMAlg interface](https://github.com/baselfawal/EvalBitTorrentRepSystems/blob/main/images/CodeSnippetTrustClass.png)
-[Source Code](https://github.com/baselfawal/EvalBitTorrentRepSystems/tree/main/TMSimPeerTrust)
