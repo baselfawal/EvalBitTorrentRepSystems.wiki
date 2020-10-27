@@ -31,6 +31,7 @@ from the IDE in this case the trace generator will pick the default values for t
 computational intensive
 
 ### Introducing new trust to the simulator
+[Source Code](https://github.com/baselfawal/EvalBitTorrentRepSystems/tree/main/TMSimPeerTrust)
 TraceSimulator Class
 1. Add new identifier to TSYS enumerator
 1. Initialize the network with the new trust class
