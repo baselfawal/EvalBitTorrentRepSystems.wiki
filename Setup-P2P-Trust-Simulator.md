@@ -3,7 +3,7 @@
 1. Download code package from https://rtg.cis.upenn.edu/qtm/doc/p2p_sim_2009_10_25.zip
 1. Extract the zip file, there are two versions one for java and one for C
 
-[Modified Source Code](https://github.com/baselfawal/EvalBitTorrentRepSystems/tree/main/TMSimPeerTrust)
+[Source Code](https://github.com/baselfawal/EvalBitTorrentRepSystems/tree/main/TMSimPeerTrust)
 
 ## Generate Trace files and Simulator commands
 If you just run the code it will produce a trace file based on default values, I have used MS Excel to generate commands
